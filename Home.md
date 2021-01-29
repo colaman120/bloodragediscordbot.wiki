@@ -9,8 +9,8 @@ The commands listed here are commands that you'll need to get started for any ga
 | ----------- | -----------                                          |
 |!game_br     | Creates a Blood Rage game                            |
 |!game_vp     | Creates a Village Pillage game                       |
-|!join        | Adds the author of the command to the current game   |
+|!join        | Adds the author of the command to the current game. Players cannot join unless a game has been set   |
 |!show_players| Shows a list of players that are currently in the game|
 |!remove_player| Removes a player. This command requires the players username and discriminator, i.e. the numbers after the # sign, as arguments for the command|
-|!clear_game  | Clears the current game. Another game command must be used to play a new game.
+|!clear_game  | Clears the current game. Another game command must be used to play a new game|
 
